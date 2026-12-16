@@ -1,18 +1,24 @@
-# SAO — Shitty Add-Ons
+# SAO — Shitty Add-Ons (a.k.a. Simple Add-Ons)
 
-**The definitive guide to understanding, designing, and building Shitty Add-Ons for conference badges.**
+**The definitive guide to understanding, designing, and building SAOs for conference badges.**
 
 <!-- TODO: hero photo of a badge covered in SAOs -->
 
 ## What is an SAO?
 
-A **Shitty Add-On (SAO)** is a small, usually artistic circuit board that plugs into a standard connector on an electronic conference badge, like the ones at DEF CON, Hackaday Supercon and many other cons. The badge provides power, and often an I²C bus plus a couple of GPIO pins. The add-on provides blinkenlights, art, sensors, games, or whatever else you can fit on a tiny PCB.
+A **Shitty Add-On** or **Simple Add-On** is a small, usually artistic circuit board that plugs into a standard connector on an electronic conference badge, like the ones at DEF CON, Hackaday Supercon and many other cons. The badge provides power, and often an I²C bus plus a couple of GPIO pins. The add-on provides blinkenlights, art, sensors, games, or whatever else you can fit on a tiny PCB.
 
-They're "shitty" on purpose. The bar to entry is low, the community is welcoming, and a first SAO can be little more than an LED and a resistor. SAOs are traded, collected, and stacked on badges, and for many people they're the gateway into PCB design.
+They're simple on purpose. The bar to entry is low, the community is welcoming, and a first SAO can be little more than an LED and a resistor. SAOs are traded, collected, and stacked on badges, and for many people they're the gateway into PCB design.
+
+Both names are correct. "Simple Add-On" works better in classrooms, workplaces, and anywhere else "shitty" won't go over well.
+
+## Feedback and quick help
+
+The badge making community is here to help.  Join us on the BadgeMakers Discord: https://discord (dot) gg (slash) R4jGhTqJ3J (obfuscated to cut down on spam)
 
 ## Pick your path
 
-| I want to…                                               | Start here                                       |
+| I want to…                                               | Go here                                       |
 | -------------------------------------------------------- | ------------------------------------------------ |
 | Learn where SAOs came from                               | [A History of the SAO](docs/history.md)          |
 | Understand the different versions of the standard        | [SAO Versions](docs/versions.md)                 |
@@ -26,7 +32,7 @@ They're "shitty" on purpose. The bar to entry is low, the community is welcoming
 ## Quick reference
 
 > [!IMPORTANT]
-> This covers the current **v1.69bis** standard. For the original 4-pin v1 layout and other variants, see [SAO Versions](docs/versions.md).
+> This covers the current **v1.69bis** standard. **This is the same as v2** For the original 4-pin v1 layout and other variants, see [SAO Versions](docs/versions.md).
 
 ### Pinout (v1.69bis, 2×3)
 

@@ -3,11 +3,15 @@
 [← Home](../README.md) · Next: [SAO Versions →](versions.md)
 
 > [!NOTE]
-> **Who this is for:** anyone curious where SAOs came from and why they're called "shitty."
+> **Who this is for:** anyone curious where SAOs came from and why they're called "shitty" (or "simple").
 
 ## In a nutshell
 
 *TODO: two or three sentences for people who just want the gist.*
+
+## The name
+
+*TODO: origin of "Shitty Add-On," when "Simple Add-On" came into use, and any other names in circulation. Both are correct today.*
 
 ## Before the SAO
 
