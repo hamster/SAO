@@ -85,3 +85,5 @@ Corrections, photos, tips, and links are all welcome. Open an issue or pull requ
 ## License
 
 [CC0 1.0 Universal](LICENSE). Public domain, so use it for anything.
+
+**Exception:** third-party images in [docs/images](docs/images/) are not covered by CC0. They remain the property of their respective owners. See the [image credits](docs/images/README.md#credits) for sources and terms.
