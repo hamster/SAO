@@ -1,0 +1,60 @@
+name: Share a photo, diagram, or resource
+description: Contribute an image, video, tool, or open-source SAO for the docs.
+title: "[Share]: "
+labels: ["media", "documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Photos, diagrams, renders, videos, and links help this guide a lot. Thanks!
+        To include an image we need to know **who owns it** and **whether we can use it**.
+        See the [image credits](https://github.com/hamster/SAO/blob/main/docs/images/README.md#credits) for how images are credited.
+  - type: dropdown
+    id: type
+    attributes:
+      label: What are you sharing?
+      options:
+        - Photo
+        - Diagram or illustration
+        - 3D render or model
+        - Video
+        - Tool or software
+        - Open-source SAO or badge design
+        - Article or spec document
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Description
+      description: What it shows or does, and where in the guide you think it belongs.
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: File or link
+      description: Drag and drop an image here, or paste a link.
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Owner / credit
+      description: Who made it? How should it be credited?
+      placeholder: "Photo: Jane Hacker"
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: Can we use it?
+      options:
+        - I made it and release it under CC0 (public domain, like the rest of this repo)
+        - I made it, but want it credited and kept under my own terms
+        - Someone else made it and I have their permission
+        - Someone else made it; it's just a link, not to be copied into the repo
+        - Not sure
+    validations:
+      required: true

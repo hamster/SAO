@@ -1,0 +1,49 @@
+name: Propose a change to the standard
+description: Suggest a change to the SAO standard itself, for discussion in Future Revisions.
+title: "[Proposal]: "
+labels: ["spec-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is for changes to the **SAO standard**, not to the docs.
+        Read [Future Revisions](https://github.com/hamster/SAO/blob/main/docs/future-revisions.md) first. Accepted proposals are summarized there.
+        Keep in mind that thousands of badges and SAOs already exist, so backward compatibility matters a lot.
+  - type: input
+    id: name
+    attributes:
+      label: Short name
+      placeholder: e.g. "Defined current budget per port"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What's wrong or missing today? Who does it affect?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What changes? Pinouts, diagrams, and part numbers welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility
+      description: What happens when a new SAO meets an old badge, and an old SAO meets a new badge?
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: Cost and complexity
+      description: Extra parts, board space, assembly difficulty, firmware work for badge makers.
+  - type: textarea
+    id: prior
+    attributes:
+      label: Prior art and discussion
+      description: Badges or SAOs that already do this, and links to any Discord or other threads.

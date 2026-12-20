@@ -1,0 +1,50 @@
+name: Suggest an update
+description: Add, expand, or improve something in the docs or hardware files.
+title: "[Update]: "
+labels: ["documentation", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping fill out the guide! Corrections, tips, links, and new sections are all welcome.
+        If something is **wrong or broken**, use **Report a problem** instead.
+  - type: dropdown
+    id: page
+    attributes:
+      label: Which page or area?
+      options:
+        - README / Quick reference
+        - A History of the SAO
+        - SAO Versions
+        - The Connector
+        - So You Want to Make an SAO
+        - Tips & Tricks
+        - Resources
+        - Future Revisions
+        - Hardware (footprints, symbols, 3D models, example project)
+        - Something new / not listed
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What should be added or changed?
+      description: Be as specific as you can. Draft wording is great if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does this help?
+      description: Who is this useful for, and what problem does it solve for them?
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or references
+      description: Links, datasheets, photos, or "I was there" are all fine. Just tell us where it comes from.
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contributing
+      options:
+        - label: I'm willing to open a pull request for this.
