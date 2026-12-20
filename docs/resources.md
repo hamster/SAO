@@ -7,6 +7,8 @@
 
 ## In this repo
 
+**Table 1: Resources in this repo**
+
 | Resource            | Location                                                       | Description |
 | ------------------- | -------------------------------------------------------------- | ----------- |
 | KiCad footprints    | [hardware/kicad/footprints](../hardware/kicad/footprints/)     | *TODO*      |
@@ -15,6 +17,8 @@
 | Example project     | [hardware/example-project](../hardware/example-project/)       | *TODO*      |
 
 ## Videos
+
+**Table 2: Videos**
 
 | Title  | Covers | Link |
 | ------ | ------ | ---- |

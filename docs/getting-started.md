@@ -20,6 +20,8 @@
 
 *TODO: idea tiers.*
 
+**Table 1: Idea levels for a first SAO**
+
 | Level        | Example                         | What you'll learn          |
 | ------------ | ------------------------------- | -------------------------- |
 | Art only     | *TODO*                          | *TODO*                     |
