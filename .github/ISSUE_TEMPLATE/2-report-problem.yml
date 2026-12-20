@@ -1,0 +1,48 @@
+name: Report a problem
+description: Something is wrong, broken, or confusing — a factual error, broken link, bad file, or rendering issue.
+title: "[Problem]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! A wrong pinout or orientation can cost someone a batch of boards, so these are taken seriously.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Factual error (pinout, orientation, dimensions, history, etc.)
+        - Broken or outdated link
+        - Problem with a hardware file (footprint, symbol, 3D model, example project)
+        - Image is wrong, missing, or miscredited
+        - Page doesn't render correctly
+        - Confusing or unclear wording
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where?
+      description: File path or page URL, plus the section heading if you can.
+      placeholder: docs/connector.md → "Badge side"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: Quote the text or describe the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What should it be?
+      description: The correct information, if you know it.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links, photos, datasheets, or measurements that back up the fix. For hardware files, include your KiCad version.
