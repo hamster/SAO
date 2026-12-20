@@ -1,0 +1,33 @@
+# Normalize all text files to LF in the repo and in working copies,
+# regardless of each contributor's core.autocrlf setting.
+* text=auto eol=lf
+
+# Docs and design files
+*.md    text eol=lf
+*.svg   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+
+# KiCad files are text; keep them LF so diffs stay clean across platforms
+*.kicad_pcb  text eol=lf
+*.kicad_sch  text eol=lf
+*.kicad_pro  text eol=lf
+*.kicad_sym  text eol=lf
+*.kicad_mod  text eol=lf
+*.kicad_wks  text eol=lf
+*.kicad_dru  text eol=lf
+*.kicad_prl  text eol=lf
+fp-lib-table   text eol=lf
+sym-lib-table  text eol=lf
+
+# Binary assets: never touch line endings, never try to diff
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.gif   binary
+*.webp  binary
+*.pdf   binary
+*.step  binary
+*.stp   binary
+*.wrl   binary
+*.zip   binary
