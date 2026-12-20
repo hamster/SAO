@@ -7,6 +7,8 @@
 
 ## At a glance
 
+**Table 1: SAO versions at a glance**
+
 | Version   | Pins | Signals                          | Introduced | Status   |
 | --------- | :--: | -------------------------------- | ---------- | -------- |
 | v1        | 4    | VCC, GND, SDA, SCL               | *TODO*     | Legacy   |
@@ -30,7 +32,20 @@
 
 ### Pinout
 
-*TODO: pin table and diagram (keep in sync with the quick reference in the README)*
+<!-- This is the canonical v1.69bis pinout. The quick reference in the README mirrors it; update both together. -->
+
+**Table 2: v1.69bis pinout**
+
+| Pin | Signal | Notes                                  |
+| :-: | ------ | -------------------------------------- |
+|  1  | VCC    | 3.3 V supplied by the badge            |
+|  2  | GND    | Ground                                 |
+|  3  | SDA    | I²C data                               |
+|  4  | SCL    | I²C clock                              |
+|  5  | GPIO1  | General purpose, badge-defined         |
+|  6  | GPIO2  | General purpose, badge-defined         |
+
+*TODO: pinout diagram*
 
 ### Connector
 
