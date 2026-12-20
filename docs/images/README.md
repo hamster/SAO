@@ -16,6 +16,8 @@ When adding an image, add a row to the credits table. Original images can be lis
 
 ## Credits
 
+**Table 1: Image credits**
+
 | File | Subject | Owner / credit | Source | Terms |
 | ---- | ------- | -------------- | ------ | ----- |
 | `dc14_bdg_img1.webp` | DEF CON 14 (2006) badge | Grand Idea Studio | [Grand Idea Studio: DEFCON 14 Badge](https://grandideastudio.com/portfolio/other/defcon-14-badge/) | All rights reserved by owner |
