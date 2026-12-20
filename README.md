@@ -14,9 +14,11 @@ Both names are correct. "Simple Add-On" works better in classrooms, workplaces, 
 
 ## Feedback and quick help
 
-The badge making community is here to help.  Join us on the BadgeMakers Discord: https://discord (dot) gg (slash) R4jGhTqJ3J (obfuscated to cut down on spam)
+The badge making community is here to help. Join us on the BadgeMakers Discord: https://discord (dot) gg (slash) R4jGhTqJ3J (obfuscated to cut down on spam)
 
 ## Pick your path
+
+**Table 1: Where to go in this guide**
 
 | I want to…                                               | Go here                                       |
 | -------------------------------------------------------- | ------------------------------------------------ |
@@ -32,9 +34,13 @@ The badge making community is here to help.  Join us on the BadgeMakers Discord:
 ## Quick reference
 
 > [!IMPORTANT]
-> This covers the current **v1.69bis** standard. **This is the same as v2** For the original 4-pin v1 layout and other variants, see [SAO Versions](docs/versions.md).
+> This covers the current **v1.69bis** standard, also known as **v2**. For the original 4-pin v1 layout and other variants, see [SAO Versions](docs/versions.md).
 
 ### Pinout (v1.69bis, 2×3)
+
+<!-- Mirror of the canonical table in docs/versions.md. Edit that one first, then copy it here. -->
+
+**Table 2: v1.69bis pinout**
 
 | Pin | Signal | Notes                                  |
 | :-: | ------ | -------------------------------------- |
@@ -53,6 +59,8 @@ The badge making community is here to help.  Join us on the BadgeMakers Discord:
 *Diagram coming soon. Full details, photos, and 3D models are on [The Connector](docs/connector.md) page.*
 
 ### Key numbers
+
+**Table 3: Key numbers**
 
 | Item                 | Value                                 |
 | -------------------- | ------------------------------------- |

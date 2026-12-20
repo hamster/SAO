@@ -29,6 +29,8 @@
 
 ## Parts
 
+**Table 1: Connector parts**
+
 | Side   | Part type | Example part numbers | Notes |
 | ------ | --------- | -------------------- | ----- |
 | Badge  | *TODO*    | *TODO*               |       |

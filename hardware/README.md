@@ -4,6 +4,8 @@
 
 Design files for building SAOs and SAO-compatible badges.
 
+**Table 1: Hardware folders**
+
 | Folder | Contents |
 | ------ | -------- |
 | [kicad/footprints](kicad/footprints/) | SAO connector footprints for the badge side and the add-on side |

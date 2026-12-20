@@ -7,37 +7,37 @@
 
 ## In a nutshell
 
-SAOs are small, artistic add-ons that use a standard interface to get power and mounting. 
+SAOs are small, artistic add-ons that use a standard interface to get power and mounting.
 
 ## Pre-history
 
-DEF CON might have been the first conference to make electronic conference badges a thing.  Other prior cons flirted with the idea, but DEF CON really brought the idea to the 'hackerverse'.
+DEF CON might have been the first conference to make electronic conference badges a thing. Other prior cons flirted with the idea, but DEF CON really brought the idea to the 'hackerverse'.
 
-At DEF CON 14 (2006), the first version of these electronic badges were presented and worn by roughly 6000 people.<sup>[[1]](#ref-1)</sup>  Hackers, being hackers, started experimenting on making their own badges.
+At DEF CON 14 (2006), the first version of these electronic badges was presented and worn by roughly 6,000 people.<sup>[[1]](#ref-1)</sup> Hackers, being hackers, started experimenting with making their own badges.
 
 <p align="center">
   <img src="images/dc14_bdg_img1.webp" alt="DEF CON 14 badge" width="500"><br>
   <em>The DEF CON 14 (2006) badge by Joe Grand: a tiny PIC microcontroller driving two blue LEDs.<sup><a href="#ref-1">[1]</a></sup></em>
 </p>
 
-Just a few years later at DEF CON 17 (2009), Ninja Networks brought in what was probably the first third-party badges, used as tokens for entrance to their party.<sup>[[2]](#ref-2)</sup>  Ninja Networks would go on to make fancier and fancier badges for the next couple of years, going so far as to set up their own cell network and use customized cell phones as the badge.<sup>[[3]](#ref-3)</sup>
+Just a few years later at DEF CON 17 (2009), Ninja Networks brought in what were probably the first third-party badges, used as tokens for entrance to their party.<sup>[[2]](#ref-2)</sup> Ninja Networks would go on to make fancier and fancier badges for the next couple of years, going so far as to set up their own cell network and use customized cell phones as the badge.<sup>[[3]](#ref-3)</sup>
 
-Queercon, always a leader in style, picked up the baton around 2012 and started building yearly badges.<sup>[[4]](#ref-4)</sup>  DEF CON DarkNet added a basic 'badge' in 2013.<sup>[[5]](#ref-5)</sup>  By 2014, Whiskey Pirates and other small groups brought out small runs of badges.<sup>[[6]](#ref-6)</sup>
+Queercon, always a leader in style, picked up the baton around 2012 and started building yearly badges.<sup>[[4]](#ref-4)</sup> DEF CON DarkNet added a basic 'badge' in 2013.<sup>[[5]](#ref-5)</sup> By 2014, Whiskey Pirates and other small groups brought out small runs of badges.<sup>[[6]](#ref-6)</sup>
 
-DEF CON 23 (2015) was the start of what would become the #badgelife boom, with many groups presenting badges for the first time.<sup>[[6]](#ref-6)</sup>  
+DEF CON 23 (2015) was the start of what would become the #badgelife boom, with many groups presenting badges for the first time.<sup>[[6]](#ref-6)</sup>
 
 ## First steps for add-ons
 
-In 2016, Queercon's badge added 'hat' expansion ports, which is likely the first instance of having a badge that had some manner of add-ons present.<sup>[[7]](#ref-7)[[8]](#ref-8)</sup>  The spec was 'leaked' before con and a handful of different designs popped up at DEF CON 24 (2016).<sup>[[7]](#ref-7)</sup>
+In 2016, Queercon's badge added 'hat' expansion ports, which is likely the first instance of having a badge that had some manner of add-ons present.<sup>[[7]](#ref-7)[[8]](#ref-8)</sup> The spec was 'leaked' before the con and a handful of different designs popped up at DEF CON 24 (2016).<sup>[[7]](#ref-7)</sup>
 
 <p align="center">
   <img src="images/queercon-2016.jpg" alt="Queercon 13 badges wearing hats" width="600"><br>
   <em>Queercon 13 badges at DEF CON 24 (2016) wearing their hats: the Human propeller beanie, the Uber top hat and the Handler cap.<sup><a href="#ref-7">[7]</a></sup> Photo: Eric Quaintance.</em>
 </p>
 
-Also in 2016 Whitney Merrill stood up a private Slack group for badge makers called 'pcbadges'.<sup>[[9]](#ref-9)</sup>  Based on a recurring joke that badge making was all consuming, the Slack was soon renamed BadgeLife.  Queercon badge designer George Louthan is credited with coining the term, describing the endless parade of late nights, shipping delays, and wrong parts as 'badgelife'.<sup>[[9]](#ref-9)</sup>  Badge makers quickly started feeding off each other for design ideas.  Later in 2017, ReanimationXP would start a Discord server named BadgeMakers, but the conversation stayed on Slack.<sup>[[10]](#ref-10)</sup>
+Also in 2016, Whitney Merrill stood up a private Slack group for badge makers called 'pcbadges'.<sup>[[9]](#ref-9)</sup> Based on a recurring joke that badge making was all-consuming, the Slack was soon renamed BadgeLife. Queercon badge designer George Louthan is credited with coining the term, describing the endless parade of late nights, shipping delays, and wrong parts as 'badgelife'.<sup>[[9]](#ref-9)</sup> Badge makers quickly started feeding off each other for design ideas. Later in 2017, ReanimationXP would start a Discord server named BadgeMakers, but the conversation stayed on Slack.<sup>[[10]](#ref-10)</sup>
 
-In 2017, the Utah-based SAINTCON conference introduced a badge that supported 'minibadges', which have a defined size and pinout.  The official badge could socket 4 of these badges, and they quickly became a trading trinket amongst con goers.<sup>[[11]](#ref-11)</sup>
+In 2017, the Utah-based SAINTCON conference introduced a badge that supported 'minibadges', which have a defined size and pinout. The official badge could socket four of these badges, and they quickly became a trading trinket amongst con-goers.<sup>[[11]](#ref-11)</sup>
 
 <p align="center">
   <img src="images/SaintconBadge2017.svg" alt="SAINTCON 2017 badge" width="500"><br>
@@ -53,35 +53,34 @@ Also in 2017, AND!XOR's team introduced a follow-up to their 2016 Bender-themed 
 
 ## China steps in
 
-Underneath all of this was a quieter shift.  Starting around 2011, Chinese fabs began selling small prototype runs to hobbyists, and by 2015 they had become the default for the hacking community.<sup>[[13]](#ref-13)[[14]](#ref-14)</sup>  These fabs offered quick turnarounds and super cheap boards.  The difference in price vs the US competition can't be overstated: in lots of instances it was literally 10x the cost, especially in small runs, to use a US-based board house.<sup>[[14]](#ref-14)</sup>  Hackers started submitting orders, and China quickly started offering discounts and partnerships to maker groups, further driving down the cost to make boards.<sup>[[15]](#ref-15)</sup>  Cheap boards made it practical to make a batch of tiny boards just to trade, which is exactly what an add-on is.
+Underneath all of this was a quieter shift. Starting around 2011, Chinese fabs began selling small prototype runs to hobbyists, and by 2015 they had become the default for the hacking community.<sup>[[13]](#ref-13)[[14]](#ref-14)</sup> These fabs offered quick turnarounds and super cheap boards. The difference in price vs the US competition can't be overstated: in lots of instances it was literally 10x the cost, especially in small runs, to use a US-based board house.<sup>[[14]](#ref-14)</sup> Hackers started submitting orders, and China quickly started offering discounts and partnerships to maker groups, further driving down the cost to make boards.<sup>[[15]](#ref-15)</sup> Cheap boards made it practical to make a batch of tiny boards just to trade, which is exactly what an add-on is.
 
 ## Depression to collaboration
 
-After DEF CON 25 (2017), as the usual post-con depression set in, the BadgeLife Slack conversation increased to fever pitch with makers salivating over things they wished to do for 2018.  The idea of a standard for add-ons started to take shape.  Brian Benchoff, a writer with Hackaday at the time, hopped into Photoshop and slapped together the first spec document that he originally titled the Shitty Addon Connector, and presented it in the BadgeLife Slack on February 13th, 2018.<sup>[[8]](#ref-8)[[15]](#ref-15)</sup>  It featured a 2x2 pin header set at a 45 degree angle, with power, ground and I2C.  The spec itself was designed for as much engineer annoyance as possible, with the Comic Sans font, the lack of engineering details, and the name itself.  Badge makers immediately started rubbing their hands together in glee and firing up KiCad (and Fritzing).
+After DEF CON 25 (2017), as the usual post-con depression set in, the BadgeLife Slack conversation increased to a fever pitch with makers salivating over things they wished to do for 2018. The idea of a standard for add-ons started to take shape. Brian Benchoff, a writer with Hackaday at the time, hopped into Photoshop and slapped together the first spec document that he originally titled the Shitty Addon Connector, and presented it in the BadgeLife Slack on February 13th, 2018.<sup>[[8]](#ref-8)[[15]](#ref-15)</sup> It featured a 2x2 pin header set at a 45-degree angle, with power, ground and I2C. The spec itself was designed for as much engineer annoyance as possible, with the Comic Sans font, the lack of engineering details, and the name itself. Badge makers immediately started rubbing their hands together in glee and firing up KiCad (and Fritzing).
 
 <p align="center">
   <img src="images/SAOv1.jpg" alt="Original Shitty Addon Connector mock-up" width="350"><br>
   <em>Brian Benchoff's original "DC26 Shitty Addon Connector" mock-up, as posted to the BadgeLife Slack on February 13, 2018: VCC, GND, SDA and SCL on a 2×2 header turned 45°.<sup><a href="#ref-15">[15]</a></sup></em>
 </p>
 
-As a last-minute addition, the DEF CON 26 (2018) badge sported one SAO port.<sup>[[16]](#ref-16)</sup>  This badge utilized the very original v1 spec with the 45 degree angle that almost no one else implemented, leading to some amusement.<sup>[[15]](#ref-15)</sup>
+As a last-minute addition, the DEF CON 26 (2018) badge sported one SAO port.<sup>[[16]](#ref-16)</sup> This badge utilized the very original v1 spec with the 45-degree angle that almost no one else implemented, leading to some amusement.<sup>[[15]](#ref-15)</sup>
 
-2018 also saw a good number of SAOs arrive on scene.  Badge makers quickly realized that 'it's a shitty add-on' was a little thin for a spec, as there were several different takes on how the spec was implemented.  Beyond that, the key problem was the mounting stability of v1 SAOs; they tended to be knocked off very easily.
+2018 also saw a good number of SAOs arrive on the scene. Badge makers quickly realized that 'it's a shitty add-on' was a little thin for a spec, as there were several different takes on how the spec was implemented. Beyond that, the key problem was the mounting stability of v1 SAOs; they tended to be knocked off very easily.
 
 ## A path to v1.69bis
 
-Following the overwhelming success of the SAO introduction, the next rev was published in March of 2019, billed as v1.69bis, again with Benchoff at the helm of the technical writeup.<sup>[[17]](#ref-17)[[18]](#ref-18)</sup>  The naming was a throwback to the often-times strange numbering of dial-up modem versions.  v1.69bis was also referred to as v2.
+Following the overwhelming success of the SAO introduction, the next rev was published in March of 2019, billed as v1.69bis, again with Benchoff at the helm of the technical write-up.<sup>[[17]](#ref-17)[[18]](#ref-18)</sup> The naming was a throwback to the oftentimes strange numbering of dial-up modem versions. v1.69bis was also referred to as v2.
 
-This new version used 2x3 shrouded connectors which grip much tighter.  It also added two more pins that were just kinda left for whatever.  Most SAOs just needed power anyway, with few that also implemented I2C.
+This new version used 2x3 shrouded connectors which grip much tighter. It also added two more pins that were just kinda left for whatever. Most SAOs just needed power anyway, with few that also implemented I2C.
 
 Later, SAO was amended to also mean 'Simple Add-On'.<sup>[[19]](#ref-19)[[20]](#ref-20)</sup>
 
 ## Moving forward
 
-As excited as badge makers were about the BadgeLife Slack, technical limitations of the free instance began to show.  Lots of historical conversation began to silently drop. Sometime around 2022, seemingly in one afternoon, badge makers made the switch and the conversation continues on the BadgeMakers Discord.<sup>[[15]](#ref-15)</sup>
+As excited as badge makers were about the BadgeLife Slack, technical limitations of the free instance began to show. Lots of historical conversation began to silently drop. Sometime around 2022, seemingly in one afternoon, badge makers made the switch, and the conversation continues on the BadgeMakers Discord.<sup>[[15]](#ref-15)</sup>
 
-The next spec, v3, is an ongoing topic.  But it's safe to say that whatever it ends up being, being backwards compatible is going to be a priority.
-
+The next spec, v3, is an ongoing topic. But it's safe to say that whatever it ends up being, backwards compatibility is going to be a priority.
 
 ## Sources
 

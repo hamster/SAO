@@ -11,6 +11,8 @@
 
 ## Known pain points
 
+**Table 1: Known pain points**
+
 | Pain point | Who it affects | Notes |
 | ---------- | -------------- | ----- |
 | *TODO*     | *TODO*         | *TODO* |
